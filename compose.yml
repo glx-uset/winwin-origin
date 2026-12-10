@@ -3,7 +3,11 @@ services:
     image: dockurr/windows
     container_name: windows
     environment:
-      VERSION: "11"
+      VERSION: "core11"
+      DISK_SIZE: "256G"
+      RAM_SIZE: "16G"
+      CPU_CORES: "4"
+      AUDIO: "Y"
     devices:
       - /dev/kvm
       - /dev/net/tun
