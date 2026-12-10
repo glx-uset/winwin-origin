@@ -3,7 +3,7 @@ services:
     container_name: windows
     image: ghcr.io/dockur/windows
     environment:
-      RAM_SIZE: "max"
+      RAM_SIZE: "14G"
       DISK_SIZE: "max"
       CPU_CORES: "max"
       DISK_MINIMUM: "1G"
